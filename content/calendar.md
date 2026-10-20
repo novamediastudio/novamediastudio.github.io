@@ -1,5 +1,9 @@
 **Exhibitions / Festivals**
 
+2026/10/17 Live Visual and Projection Mapping at Tanca Fest – Baumhaus, Bologna (IT)
+2026/2027 Turin 1911, in collab with Politecnico di Torino – UC University of San Diego, Caifornia (USA)
+
+2026/08/16 Live Visual per Gaia Banfi – Imaginaria Festival, Conversano, Bari (IT)
 2026/04/23 Installation Sincronia – Fort Jesus, Mombasa, Kenya (KEN)
 2026/03/13 Installation Beyond the Portal – OGR, Turin (IT)
 2026/02/06 • 2026/02/08 Exhibition "Soglie di movimento" with Torino Creativa - Spazio Baôm, Turin (IT)
@@ -21,7 +25,14 @@
 
 Workshops 
 
-2026/12 Projection Mapping Workshop at Recontemporary – Turin (IT)
+2026/12 <a href="https://recontemporary.com/en/workshop/spatial-narratives-videomapping-and-visual-design-by-nova-media-studio/" target="_blank" style="text-decoration: underline;">Projection Mapping Workshop at Recontemporary – Turin (IT)</a>
+
+2026/11/08 • 2026/11/10 <a href="https://baumhaus.bo.it/evento/workshop-visual-narratives-in-touchdesigner-con-nova-studio/" target="_blank" style="text-decoration: underline;">Visual Narratives in Touchdesigner at Baumhaus – Bologna (IT)</a>
+
+2026/11/08 • 2026/12/13 <a href="https://www.ifranchi.com/visualart-torino" target="_blank" style="text-decoration: underline;">Visual Arts for the Performance with I Franki – Turin (IT)</a>
+
+2026/11/28 • 2026/11/29 <a href="https://www.instagram.com/p/DeFZuJoChiY/?utm_source=ig_web_copy_link&exln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==" target="_blank" style="text-decoration: underline;">Touchdesigner Workshop at Spazio Nebula – Milan (IT)</a>
+
 2026/09 TouchDesigner Workshop at Baumhaus – Bologna (IT)
 2025/12/06 • 2025/12/08 Projection Mapping Workshop at Recontemporary – Turin (IT)
 2025/05/10 • 2025/05/11 Projection Mapping Workshop at Recontemporary – Turin (IT)

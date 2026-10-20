@@ -1,3 +1,4 @@
+<a href="https://www.djmagitalia.com/racconto-suono-immagine-spazio-secondo-nova-media-studio/" target="_blank">Il racconto di suono, immagine e spazio secondo Nova Media Studio</a>
 <a href="https://www.artuu.it/nova-media-studio-trasforma-il-forte-di-mombasa-in-un-oltre-mondo-digitale-fatto-di-luce-suono-e-memoria/" target="_blank">Nova Media Studio trasforma il forte di Mombasa in un oltre-mondo digitale fatto di luce, suono e memoria</a> 
 <a href="https://www.giornalediplomatico.it/iic-nairobi-svelata-targa-commemorativa-e-sincronia-a-fort-jesus.html" target="_blank">IIC Nairobi: svelata targa commemorativa e "Sincronia" a Fort Jesus</a> 
 <a href="https://ambnairobi.esteri.it/it/news/dall_ambasciata/2026/04/litalia-celebra-larchitetto-cairati-che-progetto-fort-jesus-in-kenya/" target="_blank">L’Italia celebra l’architetto Cairati che progettò Fort Jesus in Kenya</a>     

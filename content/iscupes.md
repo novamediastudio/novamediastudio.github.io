@@ -8,16 +8,16 @@ These visuals were mapped across a custom LED wall configuration consisting of o
 
 Produced by | <a href="https://www.instagram.com/panicoconcerti" target="_blank" style="text-decoration: underline;">@panicoconcerti</a> & <a href="https://www.instagram.com/tancarecords" target="_blank" style="text-decoration: underline;">@tancarecords</a> <br>
 Partitura visiva | Alessandro Gagliardo <br>
-Light Designer | <a href="https://www.instagram.com/simonedrocco" target="_blank" style="text-decoration: underline;">@simonedrocco</a>  <br>
+Light Designer | <a href="https://www.instagram.com/simonedrocco" target="_blank" style="text-decoration: underline;">@simonedrocco</a> <br>
 Foh engineer | Andrea Rovacchi <br>
 Monitor engineer | <a href="https://www.instagram.com/ca.schramm" target="_blank" style="text-decoration: underline;">@ca.schramm</a> <br>
 Backliner | <a href="https://www.instagram.com/daniele_volcan" target="_blank" style="text-decoration: underline;">@daniele_volcan</a> <br>
 Aiuto regia | <a href="https://www.instagram.com/moe.mjpeg" target="_blank" style="text-decoration: underline;">@moe.mjpeg</a> <br>
-Management | <a href="https://www.instagram.com/damigians" target="_blank" style="text-decoration: underline;">@damigians</a> e <a href="https://www.instagram.com/gianlu.giu" target="_blank" style="text-decoration: underline;">@gianlu.giu</a>
+Management | <a href="https://www.instagram.com/damigians" target="_blank" style="text-decoration: underline;">@damigians</a> e <a href="https://www.instagram.com/gianlu.giu" target="_blank" style="text-decoration: underline;">@gianlu.giu</a> <br>
 Tour Manager | <a href="https://www.instagram.com/oldfishbones" target="_blank" style="text-decoration: underline;">@oldfishbones</a> <br>
 Photographer | <a href="https://www.instagram.com/pieramasala_" target="_blank" style="text-decoration: underline;">@pieramasala_</a> <br>
 
-Immagini, per gentile concessione: 
+Images courtesy of: 
 <a href="https://cinemazero.it/archivi-cinemazero-images/" target="_blank" style="text-decoration: underline;">Archivio Cinema Zero </a> |
 <a href="https://www.cinetecasarda.it" target="_blank" style="text-decoration: underline;">Cineteca Sarda </a> |
 <a href="https://archive.org" target="_blank" style="text-decoration: underline;">Archive.org </a> | etna.foundation

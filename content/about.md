@@ -2,4 +2,4 @@ Nova Media Studio is a multidisciplinary duo founded in 2024 through the collabo
 
 Through experimentation with projection mapping, they have sought to mediate visual content through architectural space, proposing a narrative that moves away from the alienation of the screen. In doing so, they enhance the intrinsic nature of space itself, amplifying its sense of stillness and identity.
 
-Nova Media has collaborated with various artists and cultural institutions, including: Iosonouncane & Daniela Pes, Gio Evan, Fabrique Milano, GAM Torino, Club Silencio, Recontemporary, Reggia di Venaria, OGR, Seminaria Sogni in Terra, and Artico Club. 
+Nova Media has collaborated with various artists and cultural institutions, including: Iosonouncane, Daniela Pes, Gaia Banfi, Italian Institute of Culture in Nairobi, Politecnico of Turin, IED, Gio Evan, Fabrique Milano, GAM Torino, Club Silencio, Recontemporary, Reggia di Venaria, OGR, Seminaria Sogni in Terra, and Artico Club. 

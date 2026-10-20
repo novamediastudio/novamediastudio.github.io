@@ -1,5 +1,60 @@
 [
     {
+        "id": "gaiabanfi",
+        "title": "Gaia Banfi",
+        "type": "Media and Camera Operator | Live VFX",
+        "typeDetails": "",
+        "year": "2026",
+        "month": "8",
+        "place": "Conversano <br> (Bari, Italy)",
+        "contentFile": "content/gaiabanfi.md",
+        "mainMedia": [
+            {
+                "type": "video",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_1.mp4"
+            }
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_12.mp4"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_7.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_10.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_8.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_9.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_4.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_5.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_2.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_gaiabanfi/novamedia_gaiabanfi_6.webp"
+            }
+            
+        ]
+    },
+    {
         "id": "fortjesus",
         "title": "Sincronia",
         "type": "A/V Installation",
@@ -16,8 +71,8 @@
         ],
         "media": [
             {
-                "type": "image",
-                "src": "images/2026_fortjesus/novamedia_fortjesus_1.webp"
+                "type": "video",
+                "src": "images/2026_fortjesus/novamedia_fortjesus_9.mp4"
             },
             {
                 "type": "image",
@@ -30,8 +85,16 @@
                 "src": "images/2026_fortjesus/novamedia_fortjesus_3.webp"
             },
             {
+                "type": "video",
+                "src": "images/2026_fortjesus/novamedia_fortjesus_10.mp4"
+            },
+            {
                 "type": "image",
                 "src": "images/2026_fortjesus/novamedia_fortjesus_5.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_fortjesus/novamedia_fortjesus_11.mp4"
             },
             {
                 "type": "image",
@@ -40,8 +103,8 @@
                 "link": "https://www.isabellaindolfi.it/"
             },
             {
-                "type": "image",
-                "src": "images/2026_fortjesus/novamedia_fortjesus_8.webp"
+                "type": "video",
+                "src": "images/2026_fortjesus/novamedia_fortjesus_12.mp4"
             },
             {
                 "type": "image",
@@ -69,8 +132,9 @@
         ],
         "media": [
             {
-                "type": "image",
-                "src": "images/2026_ogr/novamedia_ogr_1.webp"
+                "type": "video",
+                "src": "images/2026_ogr/novamedia_ogr_4.mp4",
+                "controls": false
             },
             {
                 "type": "video",
@@ -84,9 +148,8 @@
                 "link": "https://www.instagram.com/dentrooallascatola/"
             },
             {
-                "type": "video",
-                "src": "images/2026_ogr/novamedia_ogr_4.mp4",
-                "controls": false
+                "type": "image",
+                "src": "images/2026_ogr/novamedia_ogr_1.webp"
             },
             {
                 "type": "image",
@@ -201,8 +264,8 @@
         ],
         "media": [
             {
-                "type": "image",
-                "src": "images/2026_artico/novamedia_artico_9.webp"
+                "type": "video",
+                "src": "images/2026_artico/novamedia_artico_2.mp4"
             },
             {
                 "type": "image",
@@ -210,35 +273,42 @@
             },
             {
                 "type": "video",
-                "src": "images/2026_artico/novamedia_artico_2.mp4",
+                "src": "images/2026_artico/novamedia_artico_4.webp",
                 "controls": false
             },
             {
                 "type": "video",
-                "src": "images/2026_artico/novamedia_artico_4.mp4",
+                "src": "images/2026_artico/novamedia_artico_5.mp4",
                 "controls": false
             },
             {
                 "type": "image",
-                "src": "images/2026_artico/novamedia_artico_5.webp"
+                "src": "images/2026_artico/novamedia_artico_6.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_artico/novamedia_artico_7.mp4"
             },
             {
                 "type": "image",
-                "src": "images/2026_artico/novamedia_artico_7.webp"
+                "src": "images/2026_artico/novamedia_artico_8.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_artico/novamedia_artico_9.webp",
+                "controls": false
+            },
+            {
+                "type": "image",
+                "src": "images/2026_artico/novamedia_artico_10.webp"
             },
             {
                 "type": "image",
                 "src": "images/2026_artico/novamedia_artico_11.webp"
             },
             {
-                "type": "video",
-                "src": "images/2026_artico/novamedia_artico_10.mp4",
-                "controls": false
-            },
-            {
-                "type": "video",
-                "src": "images/2026_artico/novamedia_artico_12.mp4",
-                "controls": false
+                "type": "image",
+                "src": "images/2026_artico/novamedia_artico_12.webp"
             }
         ]
     },

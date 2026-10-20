@@ -10,9 +10,15 @@ The composition draws its rhythmic foundation from the coastal musical tradition
 
 Curated by Isabella Indolfi, the project continues a line of site-specific research that also informed our contribution to the 2025 Seminaria Sogninterra Public Art Biennale. In returning to Fort Jesus, the work pays tribute both to the fort itself and to the legacy of Cairati — a reminder that the dialogue between Italy and East Africa has deep and enduring roots.
 
+## Related News
+<a href="https://www.ansa.it/english/news/news_from_embassies/2026/04/23/in-mombasa-kenya-art-and-technology-come-together-with-sincronia_560578e6-1cbd-4a65-9f9f-21a65767bb47.html" target="_blank" style="text-decoration: underline;">In Mombasa, Kenya, art and technology come together with ‘Sincronia’</a> <br>
+<a href="https://iicnairobi.esteri.it/en/gli_eventi/calendario/sincronia-uno-spettacolo-di-video-mapping-e-musica-dal-vivo-a-fort-jesus/" target="_blank" style="text-decoration: underline;">Sincronia”: a video mapping and live music show at Fort Jesus</a> <br>
+<a href="https://ambnairobi.esteri.it/it/news/dall_ambasciata/2026/04/litalia-celebra-larchitetto-cairati-che-progetto-fort-jesus-in-kenya/" target="_blank" style="text-decoration: underline;">L’Italia celebra l’architetto Cairati che progettò Fort Jesus in Kenya</a> <br>
+<a href="https://www.artuu.it/nova-media-studio-trasforma-il-forte-di-mombasa-in-un-oltre-mondo-digitale-fatto-di-luce-suono-e-memoria/" target="_blank" style="text-decoration: underline;">Nova Media Studio trasforma il forte di Mombasa in un oltre-mondo digitale fatto di luce, suono e memoria</a>
+
 
 ## Credits
 Visuals and Sound | Nova Media Studio <br>
 Artistic Curator | <a href="https://www.isabellaindolfi.it/" target="_blank" style="text-decoration: underline;">Isabella Indolfi</a> <br>
 Music Advisor| <a href="https://www.instagram.com/jumatutu/" target="_blank" style="text-decoration: underline;">Juma Tutu</a> <br>
-Technical Support | <a href="Jay pyrotecnics" target="_blank" style="text-decoration: underline;">Jay Pyrotechnics </a>
+Technical Support | <a href="https://www.instagram.com/jayspyrotechnics/" target="_blank" style="text-decoration: underline;">Jays Pyrotechnics </a>
