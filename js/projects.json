@@ -1,4 +1,50 @@
 [
+     {
+        "id": "tancafest",
+        "title": "Tanca Fest",
+        "type": "Projection Mapping and Live Visual",
+        "typeDetails": "",
+        "year": "2026",
+        "month": "10",
+        "place": "Baumhaus <br> (Bologna, Italy)",
+        "contentFile": "content/tancafest.md",
+        "mainMedia": [
+            {
+                "type": "video",
+                "src": "images/2026_tanca/novamedia_tancafest_1.mp4"
+            }
+        ],
+        "media": [
+            {
+                "type": "image",
+                "src": "images/2026_tanca/novamedia_tancafest_5.webp"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_tanca/novamedia_tancafest_4.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_tanca/novamedia_tancafest_8.webp"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_tanca/novamedia_tancafest_6.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_tanca/novamedia_tancafest_9.mp4"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_tanca/novamedia_tancafest_7.webp"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_tanca/novamedia_tancafest_3.webp"
+            }
+        ]
+    },
     {
         "id": "gaiabanfi",
         "title": "Gaia Banfi",
@@ -133,7 +179,7 @@
         "media": [
             {
                 "type": "video",
-                "src": "images/2026_ogr/novamedia_ogr_4.mp4",
+                "src": "images/2026_ogr/novamedia_ogr_9.mp4",
                 "controls": false
             },
             {
@@ -175,7 +221,7 @@
             },
             {
                 "type": "video",
-                "src": "images/2026_ogr/novamedia_ogr_9.mp4",
+                "src": "images/2026_ogr/novamedia_ogr_4.mp4",
                 "controls": false
             },
             {
@@ -500,12 +546,16 @@
         ],
         "media": [
             {
+                "type": "video",
+                "src": "images/2025_gioevan/novamedia_gioevan_7.mp4"
+            },
+            {
                 "type": "image",
                 "src": "images/2025_gioevan/novamedia_gioevan_1.webp"
             },
             {
                 "type": "video",
-                "src": "images/2025_gioevan/novamedia_gioevan_2.mp4"
+                "src": "images/2025_gioevan/novamedia_gioevan_10.mp4"
             },
             {
                 "type": "image",
@@ -525,11 +575,11 @@
             },
             {
                 "type": "video",
-                "src": "images/2025_gioevan/novamedia_gioevan_7.mp4"
+                "src": "images/2025_gioevan/novamedia_gioevan_8.mp4"
             },
             {
                 "type": "video",
-                "src": "images/2025_gioevan/novamedia_gioevan_8.mp4"
+                "src": "images/2025_gioevan/novamedia_gioevan_2.mp4"
             },
             {
                 "type": "image",
@@ -658,8 +708,20 @@
         ],
         "media": [
             {
+                "type": "video",
+                "src": "images/2024_venaria/novamedia_venaria_5.mp4",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+            },
+            {
                 "type": "image",
                 "src": "images/2024_venaria/novamedia_venaria_1.webp",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+            },
+            {
+                "type": "video",
+                "src": "images/2024_venaria/novamedia_venaria_6.mp4",
                 "credits": "Picture by Simone Coppola",
                 "link": "https://www.instagram.com/dentrooallascatola/"
             },
@@ -670,8 +732,20 @@
                 "link": "https://www.instagram.com/dentrooallascatola/"
             },
             {
+                "type": "video",
+                "src": "images/2024_venaria/novamedia_venaria_7.mp4",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+            },
+            {
                 "type": "image",
                 "src": "images/2024_venaria/novamedia_venaria_3.webp",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+            },
+            {
+                "type": "video",
+                "src": "images/2024_venaria/novamedia_venaria_8.mp4",
                 "credits": "Picture by Simone Coppola",
                 "link": "https://www.instagram.com/dentrooallascatola/"
             },
@@ -703,8 +777,21 @@
         ],
         "media": [
             {
+                "type": "video",
+                "src": "images/2024_ogr/novamedia_ogr24_7.mp4",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+            },
+            {
                 "type": "image",
                 "src": "images/2024_ogr/novamedia_ogr24_1.webp",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+                
+            },
+            {
+                "type": "video",
+                "src": "images/2024_ogr/novamedia_ogr24_9.mp4",
                 "credits": "Picture by Simone Coppola",
                 "link": "https://www.instagram.com/dentrooallascatola/"
             },
@@ -717,6 +804,12 @@
             {
                 "type": "image",
                 "src": "images/2024_ogr/novamedia_ogr24_3.webp",
+                "credits": "Picture by Simone Coppola",
+                "link": "https://www.instagram.com/dentrooallascatola/"
+            },
+            {
+                "type": "video",
+                "src": "images/2024_ogr/novamedia_ogr24_8.mp4",
                 "credits": "Picture by Simone Coppola",
                 "link": "https://www.instagram.com/dentrooallascatola/"
             },
