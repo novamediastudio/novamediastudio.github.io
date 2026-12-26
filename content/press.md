@@ -1,3 +1,4 @@
+<a href="https://www.bmblivestudio.it/larte-di-ascoltare-un-luogo-nova-media-racconta-larte-site-specific/" target="_blank">L’arte di ascoltare un luogo: Nova Media racconta l’arte site-specific</a>
 <a href="https://www.djmagitalia.com/racconto-suono-immagine-spazio-secondo-nova-media-studio/" target="_blank">Il racconto di suono, immagine e spazio secondo Nova Media Studio</a>
 <a href="https://www.artuu.it/nova-media-studio-trasforma-il-forte-di-mombasa-in-un-oltre-mondo-digitale-fatto-di-luce-suono-e-memoria/" target="_blank">Nova Media Studio trasforma il forte di Mombasa in un oltre-mondo digitale fatto di luce, suono e memoria</a> 
 <a href="https://www.giornalediplomatico.it/iic-nairobi-svelata-targa-commemorativa-e-sincronia-a-fort-jesus.htm" target="_blank">IIC Nairobi: svelata targa commemorativa e "Sincronia" a Fort Jesus</a> 
