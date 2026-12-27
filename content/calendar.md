@@ -1,7 +1,6 @@
 **Exhibitions / Festivals**
 2027 Turin 1911, in collab with Politecnico di Torino – UC University of San Diego, Caifornia (USA)
 
-
 2026/12/11 Live Visual and Projection Mapping at National Automobile Museum - MAUTO – Turin, (IT)
 2026/10/17 Live Visual and Projection Mapping at Tanca Fest – Baumhaus, Bologna (IT)
 2026/08/16 Live Visual per Gaia Banfi – Imaginaria Festival, Conversano, Bari (IT)
@@ -25,7 +24,6 @@
 2023, Live Visuals with Splendore – National Automobile Museum MAUTO, Turin, (IT)
 
 Workshops 
-
 2026/12/2 • 2026/12/12 <a href="https://recontemporary.com/en/workshop/spatial-narratives-videomapping-and-visual-design-by-nova-media-studio/" target="_blank" style="text-decoration: underline;">Projection Mapping Workshop at Recontemporary – Turin (IT)</a>
 
 2026/11/08 • 2026/11/10 <a href="https://baumhaus.bo.it/evento/workshop-visual-narratives-in-touchdesigner-con-nova-studio/" target="_blank" style="text-decoration: underline;">Visual Narratives in Touchdesigner at Baumhaus – Bologna (IT)</a>

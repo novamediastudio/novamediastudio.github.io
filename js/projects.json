@@ -1,4 +1,54 @@
 [
+    {
+        "id": "mauto",
+        "title": "Lightspeed Christmas",
+        "type": "Projection Mapping and Live Visual",
+        "typeDetails": "",
+        "year": "2026",
+        "month": "12",
+        "place": "MAUTO - National Automobile Museum <br> (Turin, Italy)",
+        "contentFile": "content/mauto.md",
+        "mainMedia": [
+            {
+                "type": "video",
+                "src": "images/2026_mauto/novamedia_mauto_1.mp4"
+            }
+        ],
+        "media": [
+            {
+               "type": "image",
+                "src": "images/2026_mauto/novamedia_mauto_4.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_mauto/novamedia_mauto_3.mp4"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_mauto/novamedia_mauto_2.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_mauto/novamedia_mauto_8.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_mauto/novamedia_mauto_4.mp4"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_mauto/novamedia_mauto_7.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_mauto/novamedia_mauto_2.mp4"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_mauto/novamedia_mauto_6.webp"
+            }
+        ]
+    },
      {
         "id": "tancafest",
         "title": "Tanca Fest",
