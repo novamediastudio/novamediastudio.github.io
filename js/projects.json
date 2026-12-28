@@ -1,4 +1,58 @@
 [
+     {
+        "id": "turin1911",
+        "title": "Turin 1911",
+        "type": "Digital Introduction",
+        "typeDetails": "",
+        "year": "2026",
+        "month": "12",
+        "place": "Politecnico di Torino (Italy) and UC San Diego (CA, USA)<br> ",
+        "contentFile": "content/polito.md",
+        "mainMedia": [
+            {
+                "type": "video",
+                "src": "images/2026_polito/novamedia_polito_0.mp4"
+            }
+        ],
+        "media": [
+            {
+                "type": "video",
+                "src": "images/2026_polito/novamedia_polito_3.mp4"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_polito/novamedia_polito_1.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_polito/novamedia_polito_1.mp4"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_polito/novamedia_polito_2.webp"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_polito/novamedia_polito_3.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_polito/novamedia_polito_2.mp4"
+            },
+            {
+               "type": "image",
+                "src": "images/2026_polito/novamedia_polito_4.webp"
+            },
+            {
+                "type": "video",
+                "src": "images/2026_polito/novamedia_polito_4.mp4"
+            },
+            {
+                "type": "image",
+                "src": "images/2026_polito/novamedia_polito_5.webp"
+            }
+        ]
+    },
     {
         "id": "mauto",
         "title": "Lightspeed Christmas",
